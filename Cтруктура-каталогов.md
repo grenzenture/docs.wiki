@@ -30,8 +30,10 @@
     * components - Vuejs компоненты
 
 ## Описание
-      - name-component.vue - отдельные компоненты
-      - name-component -    составные компоненты
-        - main.vue
-        - name-component.vue
-        - name-component.vue
+### Vue
+Vue компоненты могут состоять из одного или нескольких файлов.
+Пример структуры составного компонента:
+* name-component
+  * main.vue - основной файл
+    * component-one.vue - вспомогательный файл
+    * component-two.vue - вспомогательный файл
