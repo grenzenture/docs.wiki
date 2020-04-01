@@ -1,4 +1,5 @@
-## Про именование классов
+## Наименование классов
+
 ..
 ## CSS переменные
 1. Во всех проектах нужно использовать переменные для цветов и шрифтов
@@ -35,15 +36,22 @@ $FONT_TXT_CURSIVE: "AmaticSC";
 ```
 
 ## Шрифты
-### Про локальные шрифты
-бла
+### Подключение шрифтов
+1. Шрифты подключаются в файле fonts.scss. Путь к файлу в проекте: `src/scss/globals/fonts.scss`
+1. В правиле @font-face нужно указывать локальный шрифт local()
+1. Добавлять шрифты в формате woff и woff2
+
+Пример:
 ```
 @font-face {
-  font-family: 'ProbaPro';
-  src: url('../fonts/ProbaPro-Regular.woff') format('woff');
-  font-weight: normal;
-  font-style: normal;
-  font-display: swap;
+  font-family: 'Source Code Pro';
+  src: local('Source Code Pro Medium'),
+       local('Source-Code-Pro-Medium'),
+       url('SourceCodePro-Medium.woff2') format('woff2'),
+       url('SourceCodePro-Medium.woff') format('woff'),
+       url('SourceCodePro-Medium.ttf') format('truetype');
+   font-weight: 500;
+   font-style: normal;
 }
 ```
 ### Шрифт рубля
